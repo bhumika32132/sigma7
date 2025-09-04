@@ -1,2 +1,2 @@
 # sigma7
-merne stack
+merne stack.
